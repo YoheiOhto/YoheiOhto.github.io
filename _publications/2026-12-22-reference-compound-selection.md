@@ -1,16 +1,16 @@
 ---
 title: "Exploring Multi-Objective Trade-offs in Reference Compound Selection for Validation Studies of Toxicity Assays"
 collection: publications
-category: preprints
+category: manuscripts
 excerpt: "毒性評価の検証に用いる対照化合物の選定を、化学構造・物性・毒性の多様性を考慮する多目的設計問題として検討しました。"
 permalink: /publication/2025-05-11-reference-compound-selection
-date: 2025-05-11
-venue: "arXiv"
-paperurl: "https://arxiv.org/abs/2505.07140"
-citation: "Yohei Ohto, Tadahaya Mizuno, Yasuhiro Yoshikai, Hiromi Fujimoto, Hiroyuki Kusuhara. (2025). Exploring Multi-Objective Trade-offs in Reference Compound Selection for Validation Studies of Toxicity Assays. <i>arXiv preprint arXiv:2505.07140</i>."
+date: 2026-12-22
+venue: "Journal of Cheminformatics"
+paperurl: "https://doi.org/10.1186/s13321-026-01370-8"
+citation: "Yohei Ohto, Yasuhiro Yoshikai, Hiromi Fujimoto, Kaoru Sato, Hiroyuki Kusuhara, Tadahaya Mizuno. (2026). Exploring multi-objective trade-offs in reference compound selection for validation studies of toxicity assays. <i>Journal of Cheminformatics</i>, 18, 226."
 ---
 
-[プレプリントを読む（arXiv）](https://arxiv.org/abs/2505.07140)
+[論文を読む（Journal of Cheminformatics）](https://doi.org/10.1186/s13321-026-01370-8) · [プレプリント（arXiv）](https://arxiv.org/abs/2505.07140)
 
 ### 研究概要（日本語）
 

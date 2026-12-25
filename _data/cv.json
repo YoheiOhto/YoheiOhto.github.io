@@ -111,16 +111,16 @@
   "publications": [
     {
       "name": "Exploring Multi-Objective Trade-offs in Reference Compound Selection for Validation Studies of Toxicity Assays",
-      "publisher": "arXiv",
-      "releaseDate": "2025-05-11",
-      "url": "https://arxiv.org/abs/2505.07140",
-      "summary": "Yohei Ohto, Tadahaya Mizuno, Yasuhiro Yoshikai, Hiromi Fujimoto, Hiroyuki Kusuhara"
+      "publisher": "Journal of Cheminformatics",
+      "releaseDate": "2026-12-22",
+      "url": "https://doi.org/10.1186/s13321-026-01370-8",
+      "summary": "Yohei Ohto, Yasuhiro Yoshikai, Hiromi Fujimoto, Kaoru Sato, Hiroyuki Kusuhara, Tadahaya Mizuno"
     },
     {
       "name": "Defining and Evaluating Cell–Cell Relation Extraction from Biomedical Literature under Realistic Annotation Constraints",
       "publisher": "bioRxiv",
       "releaseDate": "2025-12-29",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.12.01.691726v1",
+      "url": "https://www.biorxiv.org/content/10.64898/2025.12.01.691726v2",
       "summary": "Mei Yoshikawa, Tadahaya Mizuno, Yohei Ohto, Hiromi Fujimoto, Hiroyuki Kusuhara"
     }
   ],

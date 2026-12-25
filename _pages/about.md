@@ -16,10 +16,12 @@ I am a Ph.D. student in the Laboratory of Molecular Pharmacokinetics at the Univ
 Recent Activities / 最近の主な活動
 ------
 
+- **2026/12**: **Journal of Cheminformatics に論文掲載** — ["Exploring multi-objective trade-offs in reference compound selection for validation studies of toxicity assays"](https://doi.org/10.1186/s13321-026-01370-8)
 - **2026/11/19**: **第41回日本薬物動態学会 PRIS 2026 オーガナイザー・座長** — [大会プログラム](https://www.jssx41.org/En/program.html)
+- **2026/10**: **CBI学会2026年大会 ポスター発表** — ["Systematic Evaluation of Vocabulary Size in ModernBERT Models for the Pharmaceutical Domain"](/talks/2026-10-27-cbi-2026-poster-vocabulary-size/)（タワーホール船堀）
 - **2026/10–現在**: **株式会社Preferred Networks（PFN） パートタイムエンジニア**
 - **2026/08–09**: **株式会社Preferred Networks（PFN） 夏期インターンシップ（ライフサイエンス領域）**
-- **2025/12**: **bioRxiv プレプリント公開** — ["Defining and Evaluating Cell–Cell Relation Extraction from Biomedical Literature under Realistic Annotation Constraints"](https://www.biorxiv.org/content/10.1101/2025.12.01.691726v1)
+- **2025/12**: **bioRxiv プレプリント公開** — ["Defining and Evaluating Cell–Cell Relation Extraction from Biomedical Literature under Realistic Annotation Constraints"](https://www.biorxiv.org/content/10.64898/2025.12.01.691726v2)
 - **2025/10**: **第40回日本薬物動態学会 PRIS 2025 招待講演** — ["特許時系列情報の医薬品への適用の妥当性とその in silico 毒性予測への応用"](/talks/2025-10-22-pris-2025-patent-time-series/)（みやこめっせ, 京都）
 
 Contact / 連絡先

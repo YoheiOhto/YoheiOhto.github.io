@@ -1,6 +1,11 @@
 ---
 news: 対照化合物の選定に関する論文が Journal of Cheminformatics に掲載されました。
 topic: 対照化合物の選定
+topic_en: How do we choose reference compounds?
+research_flow:
+  - Start with candidate compounds
+  - Compare structure, properties and toxicity
+  - Identify trade-offs in the diversity of the selected set
 topic_order: 1
 topic_summary: 毒性評価法の検証に使う化合物を選ぶとき、化学構造・物性・毒性の多様性をどこまで両立できるかを調べています。
 resources:

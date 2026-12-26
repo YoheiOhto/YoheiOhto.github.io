@@ -1,5 +1,10 @@
 ---
 topic: 文献からの情報抽出
+topic_en: How can we find cell interactions in the literature?
+research_flow:
+  - Select sentences from biomedical papers
+  - Annotate relationships between cells
+  - Compare extraction models with limited training data
 topic_order: 3
 topic_summary: 医学・生物学の論文から細胞同士の関係を抽出する課題を定義し、少量の注釈データで複数のモデルを評価しました。
 resources:

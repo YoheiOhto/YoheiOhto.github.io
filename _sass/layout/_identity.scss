@@ -245,6 +245,30 @@ body {
 }
 
 .home .research-topics {
+  summary { cursor: pointer; color: var(--global-link-color); }
+  .research-flow {
+    display: flex;
+    align-items: center;
+    margin: 0.6em 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.92em;
+    line-height: 1.5;
+    li { flex: 1; position: relative; margin: 0; }
+    li + li { margin-left: 2.5em; }
+    li + li::before {
+      content: "→";
+      position: absolute;
+      left: -1.75em;
+      top: calc(50% - 0.75em);
+      color: var(--global-link-color);
+    }
+    @media (max-width: 739px) {
+      display: block;
+      li + li { margin: 1.8em 0 0; }
+      li + li::before { content: "↓"; top: -1.65em; left: 0; }
+    }
+  }
   margin: 0;
   dd { margin: 0.3em 0 1.25em; font-size: 0.96rem; line-height: 1.8; }
   @media (min-width: 740px) {

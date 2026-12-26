@@ -13,13 +13,13 @@
   - 所属、職歴、「現在」の表記、業績・リンクを見直す。変更があった場合は事実を確認して更新する。
 
 ### 🎨 研究テーマの視覚化（Graphical Abstract / Visual Overview）
-- [ ] **研究テーマごとの概要図（グラフィカルアブストラクト）の作成と掲載**
-  - 特許文書からの時間軸抽出 × *in silico* 毒性予測のアプローチについて、データフロー図や概要図を作成し [about.md](file:///D:/github/0-utils/YoheiOhto.github.io/_pages/about.md) に掲載する
+- [x] **研究テーマごとの概要図（グラフィカルアブストラクト）の作成と掲載**
+  - 特許文書からの時間軸抽出 × *in silico* 毒性予測のアプローチについて、データフロー図や概要図を作成し [about.md](_pages/about.md) に掲載する
   - 初見の訪問者（研究者・企業採用担当者など）が一目で研究の面白さと新規性を理解できるようにする
 
 ### 🌐 グローバル展開・英語対応
-- [ ] **英語プロフィール（English Bio / About）の拡充**
-  - [about.md](file:///D:/github/0-utils/YoheiOhto.github.io/_pages/about.md) に詳細な英語の研究概要（Research Summary）を追加
+- [x] **英語プロフィール（English Bio / About）の拡充**
+  - [about.md](_pages/about.md) に詳細な英語の研究概要（Research Summary）を追加
   - 国際学会や海外企業・研究室からのアクセスを意識した日英併記構造の整理
 
 ### 📢 発表成果物（Talks / Publications）の一次資料化

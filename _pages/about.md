@@ -23,7 +23,16 @@ Research <span>研究テーマ</span>
 <dl class="research-topics">
 {% for item in topics %}
   <dt><a href="{{ item.url | relative_url }}">{{ item.topic }}</a></dt>
-  <dd>{{ item.topic_summary }}</dd>
+  <dd>{{ item.topic_summary }}
+    {% if item.topic_en and item.research_flow %}
+    <details lang="en">
+      <summary>{{ item.topic_en }}</summary>
+      <ol class="research-flow">
+      {% for step in item.research_flow %}<li>{{ step }}</li>{% endfor %}
+      </ol>
+    </details>
+    {% endif %}
+  </dd>
 {% endfor %}
 </dl>
 

@@ -31,7 +31,7 @@
 
 ### 見た目・細かい修正
 - [x] `_pages/about.md` の「Selected Activities」見出しを修正 — 他の見出しと形式を揃えた
-- [ ] ファビコン・OGP 画像を個人用に差し替え — 現在はテンプレのデフォルト画像
+- [x] Use the personal sunrise favicon and profile image for Open Graph previews.
 - [x] `_data/authors.yml` の bio を `_config.yml` と統一 — 現在「機械学習・バイオインフォマティクス・データ可視化」で研究内容の表現が微妙に異なる
 
 ---

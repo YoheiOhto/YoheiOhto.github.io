@@ -1,0 +1,11 @@
+<article class="publication">
+  <h3 class="archive__item-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+  <p><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }} · {% include research-links.html work=post %}</p>
+  {% if post.excerpt %}<p>{{ post.excerpt | strip_html }}</p>{% endif %}
+  {% if include.citation and post.citation %}
+    <details>
+      <summary>引用情報 / Citation</summary>
+      <p>{{ post.citation }}</p>
+    </details>
+  {% endif %}
+</article>

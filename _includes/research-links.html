@@ -1,0 +1,1 @@
+{% if include.work.paperurl %}<a href="{{ include.work.paperurl }}">原文を読む</a>{% endif %}{% for resource in include.work.resources %} · <a href="{{ resource.url }}">{{ resource.label }}</a>{% endfor %}

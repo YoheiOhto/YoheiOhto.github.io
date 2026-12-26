@@ -8,33 +8,23 @@ redirect_from:
   - /teaching.html
 ---
 
-{% include base_path %}
+## 企業での研究開発 / Industry
 
-インターンシップ・企業活動、学会オーガナイザー・コミュニティ貢献、および教育・TA活動の記録です。
+{% include employment.html details=true %}
 
----
+## 学会運営 / Community
+{: #service }
 
-### Internships / インターンシップ・職歴
+{% for item in site.data.service %}
+**{{ item.date | date: "%Y/%m/%d" }}**　[{{ item.title }}]({{ item.program }})
 
-- **2026年10月 – 現在**: **株式会社Preferred Networks（PFN） パートタイムエンジニア**
-- **2026年8月 – 9月**: **株式会社Preferred Networks（PFN） 夏期インターンシップ（ライフサイエンス領域）**
-  - 医療向け大規模言語モデルの研究開発
+{{ item.role }}として、{{ item.summary }}
+{% endfor %}
 
----
+## 教育・指導 / Teaching
+{: #teaching }
 
-### Community & Organizing / コミュニティ・学会活動
+東京大学薬学部の分子薬物動態学教室で、学生実習のTAを担当しました。
 
-- **2026年11月19日**: **第41回日本薬物動態学会 学生・若手企業研究者シンポジウム（PRIS 2026） オーガナイザー・座長**
-  - 若手研究者・学生を中心とした学術シンポジウムの企画・運営と、当日の座長を担当
-  - [大会プログラム](https://www.jssx41.org/En/program.html)
-
----
-
-### Teaching & Mentoring / 教育・TA実績
-
-- **2025年度**: **東京大学薬学部 学生実習（分子薬物動態学教室） TA**
-  - ラットを用いた解剖・薬物動態解析等の *in vivo* 実験の指導
-- **2024年度**: **東京大学薬学部 学生実習（分子薬物動態学教室） TA**
-  - ラットを用いた解剖・薬物動態解析等の *in vivo* 実験の指導
-- **2023年度**: **東京大学薬学部 学生実習（分子薬物動態学教室） TA**
-  - Python および Excel VBA を用いた *in silico* 実験・データ解析の指導
+{% for course in site.teaching reversed %}- [{{ course.date | date: "%Y" }}年度]({{ course.url | relative_url }})　{{ course.summary }}
+{% endfor %}

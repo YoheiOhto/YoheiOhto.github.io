@@ -1,16 +1,25 @@
 ---
+topic: 文献からの情報抽出
+topic_order: 3
+topic_summary: 医学・生物学の論文から細胞同士の関係を抽出する課題を定義し、少量の注釈データで複数のモデルを評価しました。
+resources:
+  - label: 研究リポジトリ
+    url: https://github.com/mizuno-group/cell-cell-bert
+  - label: 公開モデル（Hugging Face）
+    url: https://huggingface.co/collections/mizuno-group/cell-cell-bert
 title: "Defining and Evaluating Cell–Cell Relation Extraction from Biomedical Literature under Realistic Annotation Constraints"
 collection: publications
 category: preprints
 excerpt: "生物医学文献から細胞間の関係を抽出する課題を定義し、注釈付きデータを構築して複数のモデルを評価しました。"
-permalink: /publication/2025-12-29-cell-cell-relation-extraction
+permalink: /publication/2025-12-29-cell-cell-relation-extraction/
+redirect_from: /publication/2025-12-29-cell-cell-relation-extraction.html
 date: 2025-12-29
 venue: "bioRxiv"
 paperurl: "https://www.biorxiv.org/content/10.64898/2025.12.01.691726v2"
 citation: "Mei Yoshikawa, Tadahaya Mizuno, Yohei Ohto, Hiromi Fujimoto, Hiroyuki Kusuhara. (2025). Defining and Evaluating Cell–Cell Relation Extraction from Biomedical Literature under Realistic Annotation Constraints. <i>bioRxiv preprint doi:10.64898/2025.12.01.691726</i>."
 ---
 
-[プレプリントを読む（bioRxiv）](https://www.biorxiv.org/content/10.64898/2025.12.01.691726v2) · [研究リポジトリ](https://github.com/mizuno-group/cell-cell-bert) · [公開モデル（Hugging Face）](https://huggingface.co/collections/mizuno-group/cell-cell-bert)
+{% include research-links.html work=page %}
 
 研究リポジトリにはコード公開予定の記載があります。利用可能な内容はリポジトリをご確認ください。
 

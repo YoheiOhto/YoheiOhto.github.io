@@ -189,7 +189,7 @@
     }
   }
 
-  button {
+  .menu-toggle {
     position: absolute;
     height: 2.5rem;
     right: 0;
@@ -226,8 +226,13 @@
     }
 
     #theme-toggle {
-      a {
-        width: 25px;
+      button {
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        border: 0;
+        color: inherit;
+        background: transparent;
         display: flex;
         justify-content: center;
         cursor: pointer;

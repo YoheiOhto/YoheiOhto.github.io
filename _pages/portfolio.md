@@ -41,3 +41,17 @@ author_profile: true
 Pokémon Sleepの手持ちを整理し、育成候補や編成を検討するためのローカルツールです。画像・動画からの読み取りや、スマートフォン向けの表示に対応しています。未検証の個体は保護する設計です。
 
 技術: Python、SQLite、macOS Vision、HTML。 [GitHubで見る](https://github.com/YoheiOhto/sleepbox-compass) · [公開デモを見る](https://yoheiohto.github.io/sleepbox-compass/)
+
+Skills / 使用技術
+------
+
+- **Python**（メイン）— データ解析・機械学習・NLP（scikit-learn, PyTorch, RDKit など）
+- **C++**（基礎レベル）
+- **Web 開発**（HTML / CSS / Jekyll）— 研究室ウェブサイト制作
+- **機械学習・データ** — Hugging Face、vLLM、Elasticsearch、PubMed など
+- **研究・開発環境** — Git、Docker、Apptainer / Singularity、Slurm、FastAPI
+
+GitHub Activity / 開発活動
+------
+
+<a href="https://github.com/{{ site.author.github }}"><img loading="lazy" alt="GitHubの年間活動を示す3Dグラフ" src="https://raw.githubusercontent.com/YoheiOhto/YoheiOhto/main/profile-3d-contrib/profile-green-animate.svg"></a>

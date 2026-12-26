@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<main id="main" class="home">
+  <header class="profile">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="大戸陽平" width="240" height="240" fetchpriority="high">
+    <h1>大戸 陽平 <span lang="en">Yohei Ohto</span></h1>
+    <div class="profile__intro">
+      <p>{{ page.intro_ja }}</p>
+      <p lang="en">{{ page.intro_en }}</p>
+      <nav aria-label="連絡先と研究者プロフィール">
+        <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+        <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+        <a href="{{ site.author.orcid }}"><i class="fab fa-orcid" aria-hidden="true"></i> ORCID</a>
+        <a href="{{ site.author.researchgate }}"><i class="fab fa-researchgate" aria-hidden="true"></i> ResearchGate</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page__content">
+    {{ content }}
+  </div>
+</main>

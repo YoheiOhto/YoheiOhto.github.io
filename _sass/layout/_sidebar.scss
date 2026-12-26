@@ -100,7 +100,7 @@
     @include breakpoint($large) {
       padding: 4px;
       border: 2px solid var(--global-accent-color);
-      box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.12);
+      box-shadow: 0 0 0 4px rgba(45, 88, 162, 0.12);
     }
   }
 }

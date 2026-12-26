@@ -1,13 +1,13 @@
 {
-	"name": "OOjs UI icon academic-progressive",
+	"name": "Yohei Ohto",
 	"icons": [
 		{
-			"src": "/images/favicon-192x192.png",
+			"src": "./favicon-192x192.png?v=sun-y-a",
 			"sizes": "192x192",
 			"type": "image/png"
 		},
 		{
-			"src": "/images/favicon-512x512.png",
+			"src": "./favicon-512x512.png?v=sun-y-a",
 			"sizes": "512x512",
 			"type": "image/png"
 		}

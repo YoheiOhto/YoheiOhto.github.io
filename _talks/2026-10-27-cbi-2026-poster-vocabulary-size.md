@@ -1,4 +1,5 @@
 ---
+news: CBI学会2026年大会で、医薬分野向けModernBERTの語彙サイズに関する研究を発表しました。
 title: "Systematic Evaluation of Vocabulary Size in ModernBERT Models for the Pharmaceutical Domain"
 date: 2026-10-27
 event: "CBI学会2026年大会 (CBI Society Annual Meeting 2026)"

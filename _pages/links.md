@@ -12,10 +12,19 @@ Research Group / 研究グループ
 - [楠原研究室 水野班](https://www.mizuno-group.com/) *(サイト制作: 大戸陽平)*
 - [水野班 GitHub](https://github.com/mizuno-group)
 
-Profiles / 個人プロフィール
+Research resources / 研究資料
 ------
 
-- [GitHub — YoheiOhto](https://github.com/YoheiOhto)
-- [ORCID — 大戸陽平](https://orcid.org/0009-0006-3116-3007)
-- [LinkedIn — 大戸陽平](https://www.linkedin.com/in/%E9%99%BD%E5%B9%B3-%E5%A4%A7%E6%88%B8-82ba072b2)
-- Email: [oy826c60@gmail.com](mailto:oy826c60@gmail.com)
+{% for post in site.publications reversed %}
+{% if post.resources %}
+### {{ post.topic }}
+
+{% for link in post.resources %}- [{{ link.label }}]({{ link.url }})
+{% endfor %}
+{% endif %}
+{% endfor %}
+
+Contact / 連絡先
+------
+
+[{{ site.author.email }}](mailto:{{ site.author.email }})

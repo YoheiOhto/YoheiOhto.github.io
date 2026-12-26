@@ -1,0 +1,8 @@
+<ul>
+{% for job in site.data.employment %}
+  <li>{{ job.startDate | replace: '-', '/' }}–{{ job.endDate | replace: '-', '/' | default: '現在' }}
+    {{ job.company }} {{ job.position }}
+    {% if include.details and job.summary != empty %}<br>{{ job.summary }}{% endif %}
+  </li>
+{% endfor %}
+</ul>

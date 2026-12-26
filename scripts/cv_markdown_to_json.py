@@ -375,10 +375,16 @@ def create_cv_json(md_file, config_file, repo_root, output_file):
     # Extract author information
     author_info = extract_author_info(config)
     
+    employment = Path(repo_root) / "_data" / "employment.json"
+    if employment.exists():
+        work = json.loads(employment.read_text(encoding="utf-8"))
+    else:
+        work = parse_work_experience(sections.get('Work experience', ''))
+
     # Create the JSON structure
     cv_json = {
         "basics": author_info,
-        "work": parse_work_experience(sections.get('Work experience', '')),
+        "work": work,
         "education": parse_education(sections.get('Education', '')),
         "skills": parse_skills(sections.get('Skills', '')),
         "languages": [],

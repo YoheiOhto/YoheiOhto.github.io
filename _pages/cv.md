@@ -1,10 +1,12 @@
 ---
 layout: archive
+print_cv: true
 title: "履歴書 / CV"
 permalink: /cv/
 author_profile: true
 redirect_from:
-  - /resume
+  - /resume/
+  - /resume.html
 ---
 
 {% include base_path %}
@@ -16,7 +18,7 @@ redirect_from:
 
 - 所属: 東京大学大学院薬学系研究科 分子薬物動態学教室
 - 研究分野: バイオインフォマティクス、機械学習、創薬データ解析
-- 連絡先: `oy826c60@gmail.com`
+- 連絡先: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
 **学歴 / Education**
 ------
@@ -33,38 +35,11 @@ redirect_from:
 **職歴 / Internships & Employment**
 ------
 
-- 2026年10月–現在 — 株式会社Preferred Networks（PFN） パートタイムエンジニア
-- 2026年8月–9月 — 株式会社Preferred Networks（PFN） 夏期インターンシップ（ライフサイエンス領域）
-  
-**研究活動・関心 / Research Interests**
-------
+{% include employment.html %}
 
-- 創薬のためのバイオインフォマティクス
-- 文献解析へ NLP を適用した手法（自然言語処理）
-- 化合物反応の解析
-- 毒性予測とその社会実装
+## 研究業績 / Research
 
-**主要業績（Selected Publications & Preprints）**
-------
-
-<ul>{% for post in site.publications reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}</ul>
-
-**学会発表（Selected Talks）**
-------
-
-これまでの学会発表です。タイトルから各発表の詳細ページを開けます。
-
-<ul>{% for post in site.talks reversed %}
-  {% include archive-single-talk-cv.html %}
-{% endfor %}</ul>
-
-
-**受賞 / Awards & Honors**
-------
-
-- 特になし
+[論文・プレプリント（{{ site.publications | size }}件）]({{ '/publications/' | relative_url }}) · [学会発表（{{ site.talks | size }}件）]({{ '/talks/' | relative_url }}) · [研究開発と使用技術]({{ '/portfolio/' | relative_url }})
 
 **奨学金・助成 / Scholarships & Grants**
 ------
@@ -72,14 +47,8 @@ redirect_from:
 - 2024 — [知能社会国際卓越大学院プログラム（WINGS-IIW）](https://www.iiw.i.u-tokyo.ac.jp/about/)
 - 2026 — [次世代知能社会を先導する高度AI人材育成プロジェクト（BOOST NAIS）](https://spring-gx.adm.s.u-tokyo.ac.jp/ja/boost/)
 
-**教育・指導 / Teaching**
-------
+## 教育・学会活動 / Teaching & Service
 
-- 2025年度 — 東京大学薬学部 学生実習（分子薬物動態学教室）TA：ラットを用いた解剖等のin vivo実験の指導
-- 2024年度 — 東京大学薬学部 学生実習（分子薬物動態学教室）TA：ラットを用いた解剖等のin vivo実験の指導
-- 2023年度 — 東京大学薬学部 学生実習（分子薬物動態学教室）TA：Python・Excel VBAを用いたin silico実験の指導
-
-**その他（Service / Outreach）**
-------
-
-- 2026年11月19日 — 第41回日本薬物動態学会 学生・若手企業研究者シンポジウム（PRIS 2026）オーガナイザー・座長。 [大会プログラム](https://www.jssx41.org/En/program.html)
+- [学生実習のTA]({{ '/activities/#teaching' | relative_url }})　東京大学薬学部（{% for course in site.teaching %}{{ course.date | date: "%Y" }}{% unless forloop.last %}・{% endunless %}{% endfor %}年度）
+{% for item in site.data.service %}- [{{ item.role }}]({{ '/activities/#service' | relative_url }})　{{ item.title }}
+{% endfor %}

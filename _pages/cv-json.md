@@ -1,16 +1,8 @@
 ---
-layout: archive
-title: "CV"
 permalink: /cv-json/
-author_profile: false
+redirect_to: /cv/
+sitemap: false
 redirect_from:
-  - /resume-json
+  - /resume-json/
+  - /resume-json.html
 ---
-
-{% include base_path %}
-
-{% include cv-template.html %}
-
-<div class="cv-download-links">
-  <a href="{{ base_path }}/cv/" class="btn btn--inverse">View Markdown CV</a>
-</div>
